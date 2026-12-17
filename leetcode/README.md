@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0136-single-number) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0150-evaluate-reverse-polish-notation) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0167-two-sum-ii-input-array-is-sorted) |
+| [0215-kth-largest-element-in-an-array](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0215-kth-largest-element-in-an-array) |
 | [0268-missing-number](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0268-missing-number) |
 | [0682-baseball-game](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0682-baseball-game) |
 | [1001-n-repeated-element-in-size-2n-array](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/1001-n-repeated-element-in-size-2n-array) |
@@ -221,6 +222,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0088-merge-sorted-array) |
+| [0215-kth-largest-element-in-an-array](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0215-kth-largest-element-in-an-array) |
 | [0268-missing-number](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0268-missing-number) |
 | [1019-squares-of-a-sorted-array](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/1019-squares-of-a-sorted-array) |
 | [2264-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/2264-minimum-sum-of-four-digit-number-after-splitting-digits) |
@@ -249,6 +251,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0191-number-of-1-bits](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0191-number-of-1-bits) |
+| [0215-kth-largest-element-in-an-array](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0215-kth-largest-element-in-an-array) |
 ## Greedy
 |  |
 | ------- |
@@ -272,6 +275,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0215-kth-largest-element-in-an-array](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0215-kth-largest-element-in-an-array) |
 | [3555-final-array-state-after-k-multiplication-operations-i](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/3555-final-array-state-after-k-multiplication-operations-i) |
 ## Backtracking
 |  |
@@ -318,4 +322,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1791-richest-customer-wealth](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/1791-richest-customer-wealth) |
+## Quickselect
+|  |
+| ------- |
+| [0215-kth-largest-element-in-an-array](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0215-kth-largest-element-in-an-array) |
 <!---LeetCode Topics End-->
