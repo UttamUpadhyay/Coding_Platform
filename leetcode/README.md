@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0268-missing-number) |
 | [0682-baseball-game](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0682-baseball-game) |
 | [1001-n-repeated-element-in-size-2n-array](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/1001-n-repeated-element-in-size-2n-array) |
+| [1014-k-closest-points-to-origin](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/1014-k-closest-points-to-origin) |
 | [1019-squares-of-a-sorted-array](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/1019-squares-of-a-sorted-array) |
 | [1635-number-of-good-pairs](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/1635-number-of-good-pairs) |
 | [1781-check-if-two-string-arrays-are-equivalent](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/1781-check-if-two-string-arrays-are-equivalent) |
@@ -67,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0342-power-of-four](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0342-power-of-four) |
 | [0728-self-dividing-numbers](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0728-self-dividing-numbers) |
 | [1013-fibonacci-number](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/1013-fibonacci-number) |
+| [1014-k-closest-points-to-origin](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/1014-k-closest-points-to-origin) |
 | [1303-minimum-moves-to-reach-target-score](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/1303-minimum-moves-to-reach-target-score) |
 | [1406-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/1406-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1444-number-of-steps-to-reduce-a-number-to-zero](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/1444-number-of-steps-to-reduce-a-number-to-zero) |
@@ -224,6 +226,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0088-merge-sorted-array) |
 | [0215-kth-largest-element-in-an-array](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0215-kth-largest-element-in-an-array) |
 | [0268-missing-number](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0268-missing-number) |
+| [1014-k-closest-points-to-origin](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/1014-k-closest-points-to-origin) |
 | [1019-squares-of-a-sorted-array](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/1019-squares-of-a-sorted-array) |
 | [2264-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/2264-minimum-sum-of-four-digit-number-after-splitting-digits) |
 | [2917-count-pairs-whose-sum-is-less-than-target](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/2917-count-pairs-whose-sum-is-less-than-target) |
@@ -252,6 +255,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0191-number-of-1-bits](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0191-number-of-1-bits) |
 | [0215-kth-largest-element-in-an-array](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0215-kth-largest-element-in-an-array) |
+| [1014-k-closest-points-to-origin](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/1014-k-closest-points-to-origin) |
 ## Greedy
 |  |
 | ------- |
@@ -276,6 +280,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0215-kth-largest-element-in-an-array) |
+| [1014-k-closest-points-to-origin](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/1014-k-closest-points-to-origin) |
 | [3555-final-array-state-after-k-multiplication-operations-i](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/3555-final-array-state-after-k-multiplication-operations-i) |
 ## Backtracking
 |  |
@@ -326,4 +331,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0215-kth-largest-element-in-an-array) |
+| [1014-k-closest-points-to-origin](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/1014-k-closest-points-to-origin) |
+## Geometry
+|  |
+| ------- |
+| [1014-k-closest-points-to-origin](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/1014-k-closest-points-to-origin) |
+## K-D Tree
+|  |
+| ------- |
+| [1014-k-closest-points-to-origin](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/1014-k-closest-points-to-origin) |
 <!---LeetCode Topics End-->
