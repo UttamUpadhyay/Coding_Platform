@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0347-top-k-frequent-elements) |
 | [0682-baseball-game](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0682-baseball-game) |
+| [0692-top-k-frequent-words](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0692-top-k-frequent-words) |
 | [1001-n-repeated-element-in-size-2n-array](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/1001-n-repeated-element-in-size-2n-array) |
 | [1014-k-closest-points-to-origin](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/1014-k-closest-points-to-origin) |
 | [1019-squares-of-a-sorted-array](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/1019-squares-of-a-sorted-array) |
@@ -137,6 +138,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0020-valid-parentheses) |
 | [0451-sort-characters-by-frequency](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0451-sort-characters-by-frequency) |
+| [0692-top-k-frequent-words](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0692-top-k-frequent-words) |
 | [0782-jewels-and-stones](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0782-jewels-and-stones) |
 | [1205-defanging-an-ip-address](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/1205-defanging-an-ip-address) |
 | [1781-check-if-two-string-arrays-are-equivalent](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/1781-check-if-two-string-arrays-are-equivalent) |
@@ -207,6 +209,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0347-top-k-frequent-elements) |
 | [0451-sort-characters-by-frequency](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0451-sort-characters-by-frequency) |
+| [0692-top-k-frequent-words](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0692-top-k-frequent-words) |
 | [0782-jewels-and-stones](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0782-jewels-and-stones) |
 | [1001-n-repeated-element-in-size-2n-array](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/1001-n-repeated-element-in-size-2n-array) |
 | [1635-number-of-good-pairs](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/1635-number-of-good-pairs) |
@@ -232,6 +235,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0347-top-k-frequent-elements) |
 | [0451-sort-characters-by-frequency](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0451-sort-characters-by-frequency) |
+| [0692-top-k-frequent-words](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0692-top-k-frequent-words) |
 | [1014-k-closest-points-to-origin](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/1014-k-closest-points-to-origin) |
 | [1019-squares-of-a-sorted-array](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/1019-squares-of-a-sorted-array) |
 | [2264-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/2264-minimum-sum-of-four-digit-number-after-splitting-digits) |
@@ -289,6 +293,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0215-kth-largest-element-in-an-array](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0347-top-k-frequent-elements) |
 | [0451-sort-characters-by-frequency](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0451-sort-characters-by-frequency) |
+| [0692-top-k-frequent-words](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0692-top-k-frequent-words) |
 | [1014-k-closest-points-to-origin](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/1014-k-closest-points-to-origin) |
 | [3555-final-array-state-after-k-multiplication-operations-i](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/3555-final-array-state-after-k-multiplication-operations-i) |
 ## Backtracking
@@ -300,6 +305,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0347-top-k-frequent-elements) |
 | [0451-sort-characters-by-frequency](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0451-sort-characters-by-frequency) |
+| [0692-top-k-frequent-words](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0692-top-k-frequent-words) |
 | [1635-number-of-good-pairs](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/1635-number-of-good-pairs) |
 | [3778-transform-array-by-parity](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/3778-transform-array-by-parity) |
 ## Tree
@@ -357,4 +363,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0347-top-k-frequent-elements) |
 | [0451-sort-characters-by-frequency](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0451-sort-characters-by-frequency) |
+| [0692-top-k-frequent-words](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0692-top-k-frequent-words) |
+## Trie
+|  |
+| ------- |
+| [0692-top-k-frequent-words](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0692-top-k-frequent-words) |
 <!---LeetCode Topics End-->
