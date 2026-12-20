@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0215-kth-largest-element-in-an-array](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0215-kth-largest-element-in-an-array) |
 | [0268-missing-number](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0347-top-k-frequent-elements) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0350-intersection-of-two-arrays-ii) |
 | [0682-baseball-game](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0682-baseball-game) |
 | [0692-top-k-frequent-words](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0692-top-k-frequent-words) |
 | [1001-n-repeated-element-in-size-2n-array](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/1001-n-repeated-element-in-size-2n-array) |
@@ -50,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0027-remove-element](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0027-remove-element) |
 | [0088-merge-sorted-array](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0088-merge-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0167-two-sum-ii-input-array-is-sorted) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0350-intersection-of-two-arrays-ii) |
 | [1019-squares-of-a-sorted-array](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/1019-squares-of-a-sorted-array) |
 | [2128-reverse-prefix-of-word](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/2128-reverse-prefix-of-word) |
 | [2265-partition-array-according-to-given-pivot](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/2265-partition-array-according-to-given-pivot) |
@@ -208,6 +210,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0268-missing-number](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0347-top-k-frequent-elements) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0350-intersection-of-two-arrays-ii) |
 | [0451-sort-characters-by-frequency](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0451-sort-characters-by-frequency) |
 | [0692-top-k-frequent-words](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0692-top-k-frequent-words) |
 | [0782-jewels-and-stones](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0782-jewels-and-stones) |
@@ -226,6 +229,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0167-two-sum-ii-input-array-is-sorted) |
 | [0268-missing-number](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0268-missing-number) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0350-intersection-of-two-arrays-ii) |
 | [2917-count-pairs-whose-sum-is-less-than-target](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/2917-count-pairs-whose-sum-is-less-than-target) |
 ## Sorting
 |  |
@@ -234,6 +238,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0215-kth-largest-element-in-an-array](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0215-kth-largest-element-in-an-array) |
 | [0268-missing-number](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0347-top-k-frequent-elements) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0350-intersection-of-two-arrays-ii) |
 | [0451-sort-characters-by-frequency](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0451-sort-characters-by-frequency) |
 | [0692-top-k-frequent-words](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0692-top-k-frequent-words) |
 | [1014-k-closest-points-to-origin](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/1014-k-closest-points-to-origin) |
