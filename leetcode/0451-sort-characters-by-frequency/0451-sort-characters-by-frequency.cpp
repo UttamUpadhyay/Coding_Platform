@@ -8,11 +8,20 @@ public:
     for (auto i : s) {
     st[i]++;
     }
-    vector<pair<char,int>>vec(st.begin(),st.end());
+    vector<pair<char,int>>vec;
+    for (auto i : st) {
+        vec.push_back({i.first,i.second});
+    }
     sort(vec.begin(),vec.end(), cmp);
     string ans ="";
     for(int i =0; i < vec.size(); i ++){
-        ans.append(vec[i].second, vec[i].first); 
+        pair<char,int>p;
+        p = vec[i];
+        int f = p.second;
+        char c = p.first;
+        for (int j = 1; j <= f; j++ ){
+            ans.push_back(c);
+        }    
     }
     return ans;
 
