@@ -8,7 +8,10 @@ public:
         for (int i : nums){
             count[i]++;
         }
-        vector<pair<int,int>>ans(count.begin(),count.end());
+        vector<pair<int,int>>ans;
+        for (auto i : count) {
+            ans.push_back({i.first, i.second});
+        }
         sort(ans.begin(), ans.end(), cmp);
         vector<int>a;
         for (int i = 0; i < k; i++) {
