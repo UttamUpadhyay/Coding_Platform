@@ -11,13 +11,16 @@ public:
         for (auto i : words) {
             count[i]++;
         }
-        vector<pair<string,int>>vec(count.begin(), count.end());
+        vector<pair<string,int>>vec;
+        for (auto i : count) {
+            vec.push_back({i.first, i.second});
+        }
         sort(vec.begin(),vec.end(), cmp);
         vector<string>ans;
         for (int i = 0; i < k; i++) {
             ans.push_back(vec[i].first);
         }
-        // sort(ans.begin(), ans.end());
+        
         return ans;
 
     }
