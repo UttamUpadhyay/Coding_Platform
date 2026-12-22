@@ -64,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0029-divide-two-integers](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0029-divide-two-integers) |
 | [0050-powx-n](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0050-powx-n) |
 | [0062-unique-paths](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0062-unique-paths) |
+| [0069-sqrtx](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0070-climbing-stairs) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0150-evaluate-reverse-polish-notation) |
 | [0231-power-of-two](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0231-power-of-two) |
@@ -229,6 +230,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0069-sqrtx](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0069-sqrtx) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0167-two-sum-ii-input-array-is-sorted) |
 | [0268-missing-number](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0268-missing-number) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0350-intersection-of-two-arrays-ii) |
@@ -376,4 +378,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0692-top-k-frequent-words](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0692-top-k-frequent-words) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0069-sqrtx) |
 <!---LeetCode Topics End-->
