@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0136-single-number) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0150-evaluate-reverse-polish-notation) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0167-two-sum-ii-input-array-is-sorted) |
+| [0169-majority-element](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0215-kth-largest-element-in-an-array) |
 | [0268-missing-number](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0347-top-k-frequent-elements) |
@@ -212,6 +213,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0001-two-sum) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
+| [0169-majority-element](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0169-majority-element) |
 | [0268-missing-number](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0347-top-k-frequent-elements) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0350-intersection-of-two-arrays-ii) |
@@ -241,6 +243,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0088-merge-sorted-array) |
+| [0169-majority-element](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0215-kth-largest-element-in-an-array) |
 | [0268-missing-number](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0347-top-k-frequent-elements) |
@@ -275,6 +278,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
+| [0169-majority-element](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0169-majority-element) |
 | [0191-number-of-1-bits](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0191-number-of-1-bits) |
 | [0215-kth-largest-element-in-an-array](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0347-top-k-frequent-elements) |
@@ -315,6 +319,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0169-majority-element) |
 | [0347-top-k-frequent-elements](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0347-top-k-frequent-elements) |
 | [0451-sort-characters-by-frequency](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0451-sort-characters-by-frequency) |
 | [0692-top-k-frequent-words](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0692-top-k-frequent-words) |
@@ -384,4 +389,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0069-sqrtx) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0169-majority-element) |
 <!---LeetCode Topics End-->
