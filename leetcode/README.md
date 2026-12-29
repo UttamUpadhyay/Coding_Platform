@@ -72,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0070-climbing-stairs) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0150-evaluate-reverse-polish-notation) |
 | [0168-excel-sheet-column-title](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0168-excel-sheet-column-title) |
+| [0171-excel-sheet-column-number](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0171-excel-sheet-column-number) |
 | [0231-power-of-two](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0231-power-of-two) |
 | [0258-add-digits](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0258-add-digits) |
 | [0268-missing-number](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0268-missing-number) |
@@ -147,6 +148,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0020-valid-parentheses) |
 | [0168-excel-sheet-column-title](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0168-excel-sheet-column-title) |
+| [0171-excel-sheet-column-number](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0171-excel-sheet-column-number) |
 | [0451-sort-characters-by-frequency](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0451-sort-characters-by-frequency) |
 | [0692-top-k-frequent-words](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0692-top-k-frequent-words) |
 | [0782-jewels-and-stones](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0782-jewels-and-stones) |
