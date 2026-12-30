@@ -53,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0027-remove-element](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0027-remove-element) |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0088-merge-sorted-array](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0088-merge-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0167-two-sum-ii-input-array-is-sorted) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0350-intersection-of-two-arrays-ii) |
@@ -148,6 +149,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0020-valid-parentheses) |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0168-excel-sheet-column-title](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0171-excel-sheet-column-number) |
 | [0451-sort-characters-by-frequency](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0451-sort-characters-by-frequency) |
@@ -402,4 +404,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0169-majority-element) |
+## String Matching
+|  |
+| ------- |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Z Algorithm
+|  |
+| ------- |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Knuth–Morris–Pratt Algorithm
+|  |
+| ------- |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Boyer–Moore String-Search Algorithm
+|  |
+| ------- |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 <!---LeetCode Topics End-->
