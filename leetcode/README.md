@@ -91,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1635-number-of-good-pairs](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/1635-number-of-good-pairs) |
 | [1674-minimum-operations-to-make-array-equal](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/1674-minimum-operations-to-make-array-equal) |
 | [1806-count-of-matches-in-tournament](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/1806-count-of-matches-in-tournament) |
+| [2032-largest-odd-number-in-string](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/2032-largest-odd-number-in-string) |
 | [2106-find-greatest-common-divisor-of-array](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/2106-find-greatest-common-divisor-of-array) |
 | [2264-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/2264-minimum-sum-of-four-digit-number-after-splitting-digits) |
 | [2288-count-operations-to-obtain-zero](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/2288-count-operations-to-obtain-zero) |
@@ -157,6 +158,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0782-jewels-and-stones](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/0782-jewels-and-stones) |
 | [1205-defanging-an-ip-address](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/1205-defanging-an-ip-address) |
 | [1781-check-if-two-string-arrays-are-equivalent](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/1781-check-if-two-string-arrays-are-equivalent) |
+| [2032-largest-odd-number-in-string](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/2032-largest-odd-number-in-string) |
 | [2128-reverse-prefix-of-word](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/2128-reverse-prefix-of-word) |
 | [2137-final-value-of-variable-after-performing-operations](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/2137-final-value-of-variable-after-performing-operations) |
 | [3194-find-words-containing-character](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/3194-find-words-containing-character) |
@@ -299,6 +301,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1303-minimum-moves-to-reach-target-score](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/1303-minimum-moves-to-reach-target-score) |
 | [1448-maximum-69-number](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/1448-maximum-69-number) |
+| [2032-largest-odd-number-in-string](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/2032-largest-odd-number-in-string) |
 | [2264-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/UttamUpadhyay/Coding_Platform/tree/master/LeetCode/2264-minimum-sum-of-four-digit-number-after-splitting-digits) |
 ## Prefix Sum
 |  |
